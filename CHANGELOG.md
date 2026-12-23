@@ -5,6 +5,16 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.2.13] - 2026-12-23
+
+### Fixed
+- Fix a `TypeError` in `do_shortcode()` for every shortcode without attributes, e.g. `[foo]` (since 0.2.12). `shortcode_parse_atts()` always returns an array now; without attributes it contains one empty string
+- Fix PHP 8.4 deprecations: the `$include_path` parameters are explicitly nullable
+- Keep the text in `shortcode_parse_atts()` if it is not valid UTF-8, instead of passing `null` on
+
+### Changed
+- Add PHPStan and more precise PHPDoc types
+
 ## [0.2.12] - 2026-04-24
 
 ### Changed
@@ -114,7 +124,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Fix logical operator style
 - Fix license identifier (SPDX)
 
-[Unreleased]: https://github.com/voku/php-hooks/compare/0.2.11...HEAD
+[Unreleased]: https://github.com/voku/php-hooks/compare/0.2.13...HEAD
+[0.2.13]: https://github.com/voku/php-hooks/compare/0.2.12...0.2.13
+[0.2.12]: https://github.com/voku/php-hooks/compare/0.2.11...0.2.12
 [0.2.11]: https://github.com/voku/php-hooks/compare/0.2.10...0.2.11
 [0.2.10]: https://github.com/voku/php-hooks/compare/0.2.9...0.2.10
 [0.2.9]: https://github.com/voku/php-hooks/compare/0.2.8...0.2.9
