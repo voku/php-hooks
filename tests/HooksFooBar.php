@@ -3,7 +3,7 @@
 /**
  * Class HooksFooBar
  */
-class HooksFooBar extends \PHPUnit\Framework\TestCase
+class HooksFooBar
 {
     protected $foo = '';
 
