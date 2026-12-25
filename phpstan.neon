@@ -1,5 +1,7 @@
 parameters:
   level: 1
+  # PHPStan 1.x (PHP 7.2 and 7.3) needs these patterns, 2.x does not report the errors any more
+  reportUnmatchedIgnoredErrors: false
   paths:
     - src/voku/helper/Hooks.php
   ignoreErrors:
